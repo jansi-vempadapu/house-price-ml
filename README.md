@@ -1,2 +1,2 @@
 # house-price-ml
-To implement linear regression and calculate MSE,MAE,RMSE
+Simple Linear Regression Project. This project demonstrates how to perform data cleaning, preprocessing, and simple linear regression using the Python Programming Language. It takes a CSV dataset, processes numeric data, and fits a linear regression model to predict a target variable from a selected feature. It also visualizes the data and the regression line. Not only linear regression, but also Ridge Regression and Lasso Regression are checked, and finally, a non-linear model, which is the Decision Tree Regressor, is also used. It mainly helps in checking how different types of models work differently for different test cases.
